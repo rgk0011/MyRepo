@@ -12,7 +12,7 @@ SHELL ["/bin/bash", "-o", "pipefail", "-c"]
 
 # --- Hedefe özel ayarlar ---
 # SageAttention hangi GPU mimarileri için derlenecek (GPU'suz CI'da şart)
-ARG TORCH_CUDA_ARCH_LIST="8.0;8.6;8.9;9.0"
+ARG TORCH_CUDA_ARCH_LIST="8.9"
 # Boş değilse torch bu paketlerle yeniden kurulur (Blackwell / CUDA 13 için)
 ARG TORCH_PACKAGES=""
 ARG TORCH_INDEX_URL=""
